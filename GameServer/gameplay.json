@@ -1,0 +1,18 @@
+{
+  "StartingValues": {
+    "Name": "Meowhile",
+    "PlayerLevel": 8,
+    "HeadPhoto": 1501,
+    "HeadFrame": 80060009,
+    "Characters": [ 1603, 1103, 1302 ],
+    "Position": {
+      "X": -102552,
+      "Y": 79379,
+      "Z": 14466
+    }
+  },
+  "Features": {
+    "TeleportByMapMark": true,
+    "UnlimitedEnergy": false
+  }
+}
